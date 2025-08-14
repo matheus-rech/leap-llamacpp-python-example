@@ -1,6 +1,6 @@
 # lfm-llamacpp-py
 
-A simple Python example to run [LFM2]((https://huggingface.co/LiquidAI/lfm2-686d721927015b2ad73eaa38) with 
+A simple Python example to run [LFM2](https://huggingface.co/LiquidAI/lfm2-686d721927015b2ad73eaa38) with 
 [llama.cpp](https://github.com/ggerganov/llama.cpp) using the [`llama-cpp-python`](https://github.com/abetlen/llama-cpp-python) bindings.  
 This script demonstrates how to create a chat loop with system prompts and persistent conversation history.
 
