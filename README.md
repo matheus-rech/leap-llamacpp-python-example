@@ -19,12 +19,19 @@ cd lfm-llamacpp-py
 ## 📁 Model Setup
 
 Download a suitable GGUF model from the [LFM2 1.2B GGUF HuggingFace repo](https://huggingface.co/LiquidAI/LFM2-1.2B-GGUF) and place it in the `./models/` directory:
+> ⚠️ **Important**: If you clone the HuggingFace repository using `git clone`, you might only get Git LFS pointer files (small 134-byte files) instead of the actual model files. We recommend downloading the GGUF files directly from the HuggingFace web interface to avoid this issue.
 
 Example:
 
 ```
 models/
 └── LFM2-1.2B-Q4_0.gguf
+```
+
+Lastly, update the `MODEL_GGUF_FILE` variable in `main.py`:
+
+```python
+MODEL_GGUF_FILE = "./models/your-chosen-model.gguf"
 ```
 
 ---
@@ -65,7 +72,3 @@ You can modify the default system prompt by editing this line in `main.py`:
 ```python
 SYSTEM_PROMPT = "You're a helpful assistant. Be concise and accurate."
 ```
-
-To use a different model file, update the `MODEL_FILE` path accordingly.
-
----
